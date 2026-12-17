@@ -19,7 +19,7 @@ An independent Unreal Engine 5 project focused on gameplay systems, multiplayer 
 **Multiplayer:** Epic Online Services (EOS), custom session and social systems  
 **Avatar Integration:** Ready Player Me, GLB  
 **Destruction:** Unreal Engine Chaos  
-**Tools:** Visual Studio, Git, Blender, Swagger
+**Tools:** JetBrains Rider, Git, Blender, Swagger
 
 ## Development Approach
 
