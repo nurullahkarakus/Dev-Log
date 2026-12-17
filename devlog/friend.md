@@ -2,36 +2,11 @@
 
 # Friend System & Social Backend Integration
 
-<table>
-  <tr>
-    <td width="50%">
-      <img src="../assets/friend/friend-1.gif" alt="Friend list and social overview" width="100%">
-      <p align="center"><sub>Friend list and relationship overview</sub></p>
-    </td>
-    <td width="50%">
-      <img src="../assets/friend/friend-2.gif" alt="Player search and friend management" width="100%">
-      <p align="center"><sub>Player search and friend management</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <img src="../assets/friend/friend-3.gif" alt="Incoming and outgoing friend requests" width="100%">
-      <p align="center"><sub>Incoming and outgoing requests</sub></p>
-    </td>
-    <td width="50%">
-      <img src="../assets/friend/friend-4.gif" alt="Direct messages and sticker gifts" width="100%">
-      <p align="center"><sub>Direct messages and sticker gifts</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <img src="../assets/friend/friend-5.gif" alt="Friendship type management" width="100%">
-      <p align="center"><sub>Friendship type management</sub></p>
-    </td>
-  </tr>
-</table>
+A social system built on my custom C#/.NET REST API and MySQL database.
 
-## Friend List & Relationship Data
+## 1. Friend List & Relationship Data
+
+![Friend list and relationship overview](../assets/friend/friend-1.gif)
 
 I developed a friend management interface connected to my custom-built backend.
 
@@ -47,7 +22,9 @@ Selecting a friend displays additional relationship information, including:
 
 The interface also provides separate views for incoming and outgoing friend requests.
 
-## Player Search & SMCode
+## 2. Player Search & SMCode
+
+![Player search and friend management](../assets/friend/friend-2.gif)
 
 I implemented a player search system that queries the database as the user types. Search results are updated with each keystroke, allowing players to find other accounts without needing to open their existing friend list.
 
@@ -60,7 +37,9 @@ The available actions depend on the relationship status:
 
 This means friend management is not restricted to the existing friend list.
 
-## Friend Request Management
+## 3. Friend Request Management
+
+![Incoming and outgoing requests](../assets/friend/friend-3.gif)
 
 I implemented separate interfaces for incoming and outgoing friend requests.
 
@@ -70,7 +49,9 @@ All these operations are processed through the API first. The interface updates 
 
 When an outgoing request is accepted, it is automatically removed from the pending requests list. The same API-driven approach is used for sending, cancelling, accepting and rejecting requests.
 
-## Direct Messages & Friendship Progression
+## 4. Direct Messages & Friendship Progression
+
+![Direct messages and sticker gifts](../assets/friend/friend-4.gif)
 
 I implemented direct messaging directly from the friend list, without opening a separate chat window.
 
@@ -80,7 +61,9 @@ Friendship data is maintained individually for each user relationship. Each pair
 
 This allows relationships to progress independently depending on interactions between specific players.
 
-## Friendship Type Management
+## 5. Friendship Type Management
+
+![Friendship type management](../assets/friend/friend-5.gif)
 
 I also implemented a dedicated interface for changing the friendship type between two players.
 
@@ -88,7 +71,7 @@ Friendship types and scores are managed individually for each relationship and r
 
 This keeps relationship information consistent with the stored user data rather than relying on fixed values inside the game client.
 
-## Backend & Database Architecture
+## 6. Backend & Database Architecture
 
 I built the social system around my custom C#/.NET REST API and MySQL database.
 

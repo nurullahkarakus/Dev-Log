@@ -2,9 +2,11 @@
 
 # Build Mode & Multiplayer Construction System
 
-<table>   <tr>     <td width="33%">       <img src="../assets/build-mode/build-mode-1.gif" alt="Grid-based floor placement" width="100%">       <p align="center"><sub>Grid-based floor placement</sub></p>     </td>     <td width="33%">       <img src="../assets/build-mode/build-mode-2.gif" alt="Wall placement with ghost preview" width="100%">       <p align="center"><sub>Wall placement & ghost preview</sub></p>     </td>     <td width="33%">       <img src="../assets/build-mode/build-mode-3.gif" alt="Stairs and upper floor construction" width="100%">       <p align="center"><sub>Stairs & upper floor construction</sub></p>     </td>   </tr>   <tr>     <td width="33%">       <img src="../assets/build-mode/build-mode-4.gif" alt="Construction previews and material variations" width="100%">       <p align="center"><sub>Construction previews & materials</sub></p>     </td>     <td width="33%">       <img src="../assets/build-mode/build-mode-5.gif" alt="Grid placement tests" width="100%">       <p align="center"><sub>Floor placement tests</sub></p>     </td>     <td width="33%">       <img src="../assets/build-mode/build-mode-6.gif" alt="Stair placement tests" width="100%">       <p align="center"><sub>Stair placement tests</sub></p>     </td>   </tr> </table>
+A grid-based building system inspired by Fortnite, written in C++ in Unreal Engine 5.
 
-## Grid-based construction
+## 1. Grid-based Construction
+
+<p><img src="../assets/build-mode/build-mode-1.gif" alt="Grid-based floor placement" width="240">&nbsp;<img src="../assets/build-mode/build-mode-5.gif" alt="Floor placement tests" width="240"></p>
 
 I developed the building system with inspiration from Fortnite's construction mechanics, focusing on grid-based placement rather than freeform positioning.
 
@@ -12,7 +14,9 @@ Floor pieces are aligned to a structured grid, preventing unwanted overlaps and 
 
 I developed the system entirely in C++ using Unreal Engine 5.
 
-## Ghost previews & placement
+## 2. Ghost Previews & Placement
+
+<p><img src="../assets/build-mode/build-mode-2.gif" alt="Wall placement with ghost preview" width="240">&nbsp;<img src="../assets/build-mode/build-mode-3.gif" alt="Stairs and upper floor" width="240">&nbsp;<img src="../assets/build-mode/build-mode-6.gif" alt="Stair placement tests" width="240"></p>
 
 Every construction piece has a ghost preview that appears before placement, allowing players to see where the structure will be built.
 
@@ -29,7 +33,9 @@ The system supports multiple construction types:
 
 Upper-floor construction uses a separate material and building piece, following the same general approach as Fortnite's building system.
 
-## Material variations
+## 3. Material Variations
+
+![Construction materials](../assets/build-mode/build-mode-4.gif)
 
 I implemented three distinct construction materials:
 
@@ -41,7 +47,7 @@ Each material has its own visual appearance and construction properties. Differe
 
 Each construction piece also has its own health and damage behavior. I documented the damage system separately in the [Damage System](./damage.md) Dev-Log.
 
-## Multiplayer construction
+## 4. Multiplayer Construction
 
 I designed the building system to support multiplayer gameplay.
 
@@ -49,7 +55,7 @@ Construction placement and building interactions are designed to work across net
 
 I developed the system without relying on third-party building plugins.
 
-## C++ architecture & implementation
+## 5. C++ Architecture & Implementation
 
 I implemented the underlying gameplay logic, data handling and system functionality in C++.
 
@@ -57,7 +63,7 @@ I do not use Blueprints for gameplay logic or system implementation. I use widge
 
 This keeps the building system's logic centralized in C++ while allowing visual elements to be designed independently.
 
-## Runtime avatar integration
+## 6. Runtime Avatar Integration
 
 Players enter the game using their selected Ready Player Me avatars from the avatar management system I developed.
 

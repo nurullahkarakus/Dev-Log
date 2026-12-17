@@ -2,30 +2,11 @@
 
 # Building Damage & Destruction System
 
-<table>
-  <tr>
-    <td width="50%">
-      <img src="../assets/damage/damage-1.gif" alt="Placement of wood, brick and metal walls" width="100%">
-      <p align="center"><sub>Wall placement with different materials</sub></p>
-    </td>
-    <td width="50%">
-      <img src="../assets/damage/damage-2.gif" alt="Pickaxe damage applied to a wooden wall" width="100%">
-      <p align="center"><sub>Wood wall damage and destruction</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <img src="../assets/damage/damage-3.gif" alt="Pickaxe damage applied to a brick wall" width="100%">
-      <p align="center"><sub>Brick wall damage and destruction</sub></p>
-    </td>
-    <td width="50%">
-      <img src="../assets/damage/damage-4.gif" alt="Pickaxe damage applied to a metal wall" width="100%">
-      <p align="center"><sub>Metal wall damage and destruction</sub></p>
-    </td>
-  </tr>
-</table>
+Material-based building health and Chaos destruction, built on top of the Build Mode system.
 
-## Material-based damage
+## 1. Material-based Damage
+
+![Wood, brick and metal walls](../assets/damage/damage-1.gif)
 
 I developed a building damage system with different damage values for each construction material.
 
@@ -41,25 +22,27 @@ Each pickaxe hit applies a different amount of damage depending on the wall mate
 
 This gives each material a different level of resistance and changes how many hits are required to destroy it.
 
-## Damage feedback
+## 2. Damage Feedback
+
+<p><img src="../assets/damage/damage-2.gif" alt="Wood wall damage" width="240">&nbsp;<img src="../assets/damage/damage-3.gif" alt="Brick wall damage" width="240">&nbsp;<img src="../assets/damage/damage-4.gif" alt="Metal wall damage" width="240"></p>
 
 When a player hits a construction piece, I display the damage value at the impact location.
 
 A health progress bar above the structure also shows its remaining durability, giving immediate visual feedback after each hit.
 
-## Destruction system
+## 3. Destruction System
 
 When a construction piece reaches zero health, I trigger its destruction using Unreal Engine's Chaos Destruction system.
 
 The structure breaks apart instead of simply disappearing, providing physical destruction feedback during gameplay.
 
-## Multiplayer implementation
+## 4. Multiplayer Implementation
 
 I designed and implemented the damage and destruction mechanics to work in the online multiplayer environment.
 
 The system connects construction health, damage feedback and destruction behavior with the multiplayer building system, allowing players to interact with destructible structures during a shared gameplay session.
 
-## C++ implementation
+## 5. C++ Implementation
 
 I implemented the underlying damage calculations, material-specific behavior and gameplay logic in C++ using Unreal Engine.
 

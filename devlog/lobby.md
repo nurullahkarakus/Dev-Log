@@ -2,30 +2,11 @@
 
 # Multiplayer Lobby & Session Management
 
-<table>
-  <tr>
-    <td width="50%">
-      <img src="../assets/lobby/lobby-1.gif" alt="EOS login and lobby entry" width="100%">
-      <p align="center"><sub>EOS authentication and lobby entry</sub></p>
-    </td>
-    <td width="50%">
-      <img src="../assets/lobby/lobby-2.gif" alt="Independent lobby instances for two clients" width="100%">
-      <p align="center"><sub>Independent lobby instances</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <img src="../assets/lobby/lobby-3.gif" alt="Party members selecting a game mode" width="100%">
-      <p align="center"><sub>Party formation and mode selection</sub></p>
-    </td>
-    <td width="50%">
-      <img src="../assets/lobby/lobby-4.gif" alt="Friend invitation, avatar synchronization and match transition" width="100%">
-      <p align="center"><sub>Friend invitations and multiplayer transition</sub></p>
-    </td>
-  </tr>
-</table>
+The party lobby and session flow, built on Epic Online Services and my own social system.
 
-## EOS Authentication & Lobby Entry
+## 1. EOS Authentication & Lobby Entry
+
+![EOS authentication and lobby entry](../assets/lobby/lobby-1.gif)
 
 I integrated Epic Online Services (EOS) authentication to handle player login and entry into the multiplayer environment.
 
@@ -33,7 +14,9 @@ After logging in, players can select a game mode and enter its lobby through a l
 
 The first GIF demonstrates two separate clients during this process, including a client waiting while the other completes its entry.
 
-## Independent Lobby Instances
+## 2. Independent Lobby Instances
+
+![Independent lobby instances](../assets/lobby/lobby-2.gif)
 
 One of the main challenges I addressed was the default behavior encountered when testing multiplayer sessions directly through the Unreal Engine editor.
 
@@ -45,7 +28,9 @@ This also allows one client to enter the game while another client remains in th
 
 I implemented this separation to make lobby behavior more consistent with the intended player experience.
 
-## Party Interface & Game Mode Selection
+## 3. Party Interface & Game Mode Selection
+
+![Party formation and mode selection](../assets/lobby/lobby-3.gif)
 
 I created a Fortnite-inspired lobby interface where players can form parties and select a game mode together.
 
@@ -53,7 +38,9 @@ The interface provides a central place for party members to prepare before enter
 
 The visual design takes inspiration from Fortnite's lobby presentation, while the underlying systems are independently implemented.
 
-## Friend Invitations & Party Joining
+## 4. Friend Invitations & Party Joining
+
+![Friend invitation and match transition](../assets/lobby/lobby-4.gif)
 
 I connected my custom friend system to the multiplayer lobby flow.
 
@@ -63,7 +50,7 @@ When an invitation arrives, the receiving player sees an on-screen notification.
 
 This connects the social backend with the multiplayer session management system.
 
-## Runtime Avatar Synchronization
+## 5. Runtime Avatar Synchronization
 
 Players use their selected Ready Player Me avatars inside the lobby.
 
@@ -71,7 +58,7 @@ When a player joins, I synchronize their selected avatar with the other players 
 
 I designed this flow to keep avatar presentation consistent across connected players.
 
-## Ready State & Match Transition
+## 6. Ready State & Match Transition
 
 Once party members are in the same lobby, they can prepare for the match using the Ready system.
 
@@ -79,7 +66,7 @@ After the party members are ready, the host can initiate the match transition.
 
 The clients then move from the lobby environment into the gameplay level, where both players spawn together in the same multiplayer session.
 
-## Technical Implementation
+## 7. Technical Implementation
 
 I developed the lobby flow by connecting several independently implemented systems:
 

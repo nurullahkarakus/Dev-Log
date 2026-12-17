@@ -2,40 +2,11 @@
 
 # Authentication, Account Management & Avatar Integration
 
-<table>
-  <tr>
-    <td width="50%">
-      <img src="../assets/login/eos-login.gif" alt="EOS login with two clients" width="100%">
-      <p align="center"><sub>EOS authentication and player data retrieval</sub></p>
-    </td>
-    <td width="50%">
-      <img src="../assets/login/forgot.gif" alt="Password recovery through email" width="100%">
-      <p align="center"><sub>Email-based password recovery</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <img src="../assets/login/register.gif" alt="Account registration and database integration" width="100%">
-      <p align="center"><sub>Account registration and validation</sub></p>
-    </td>
-    <td width="50%">
-      <img src="../assets/login/login-1.gif" alt="Login API request and response in Swagger" width="100%">
-      <p align="center"><sub>Authentication API testing with Swagger</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <img src="../assets/login/login-2.gif" alt="Username and password login with avatar loading screen" width="100%">
-      <p align="center"><sub>Standard login and avatar loading sequence</sub></p>
-    </td>
-    <td width="50%">
-      <img src="../assets/login/login-3.gif" alt="Login with another account and its selected avatar" width="100%">
-      <p align="center"><sub>Account-specific avatar loading</sub></p>
-    </td>
-  </tr>
-</table>
+Account creation, login and password recovery, connected to EOS and to my custom C#/.NET backend.
 
-## EOS Authentication & Player Data
+## 1. EOS Authentication & Player Data
+
+![EOS login with two clients](../assets/covers/login.gif)
 
 I integrated Epic Online Services (EOS) authentication to support player login through EOS.
 
@@ -45,7 +16,9 @@ This connects the EOS identity with my own account and player data management sy
 
 The demonstration shows two clients logging in independently and retrieving their respective player data.
 
-## Account Registration
+## 2. Account Registration
+
+![Account registration](../assets/login/register.gif)
 
 I developed a custom registration flow connected to my backend.
 
@@ -55,7 +28,9 @@ The registration process communicates with my REST API, and the resulting accoun
 
 I also demonstrate the registration requests and responses through Swagger, allowing the backend operations to be inspected separately from the game client.
 
-## Password Recovery
+## 3. Password Recovery
+
+![Email-based password recovery](../assets/login/forgot.gif)
 
 I implemented an email-based password recovery flow.
 
@@ -65,7 +40,9 @@ If the account exists, the system sends a password reset link by email. Followin
 
 I also demonstrate the corresponding API operations and response data through Swagger.
 
-## Authentication API
+## 4. Authentication API
+
+![Login request in Swagger](../assets/login/login-1.gif)
 
 I use Swagger to test and inspect the authentication endpoints independently of the game client.
 
@@ -73,7 +50,9 @@ The demonstration includes a login request using a username and password, along 
 
 This provides a separate view of how the authentication process communicates with my backend.
 
-## Standard Login & Avatar Loading
+## 5. Standard Login & Avatar Loading
+
+![Standard login and avatar loading](../assets/login/login-2.gif)
 
 In addition to EOS authentication, I implemented a standard login option using a username and password.
 
@@ -85,7 +64,9 @@ For newly registered accounts without a selected avatar, I assign one of six pre
 
 I also check avatar URLs and their update timestamps to determine whether locally available avatar data needs to be refreshed.
 
-## Account-Specific Avatar Integration
+## 6. Account-Specific Avatar Integration
+
+![Login with another account](../assets/login/login-3.gif)
 
 I designed the login flow to retrieve the avatar associated with each individual account.
 
@@ -93,7 +74,7 @@ The final demonstrations show different users logging in and spawning with their
 
 This connects account authentication, database-backed player information and the Ready Player Me integration into a single login flow.
 
-## Backend & Technical Implementation
+## 7. Backend & Technical Implementation
 
 I developed the account management backend using C#/.NET REST API and MySQL.
 

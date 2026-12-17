@@ -2,15 +2,17 @@
 
 # Gameplay HUD & Compass System
 
-<img src="../assets/components/compass-system.gif" alt="Gameplay HUD and compass system" width="100%">
+A Fortnite-inspired gameplay HUD with a compass at the top center of the screen.
 
-## Compass System
+## 1. Compass System
+
+![Gameplay HUD and compass](../assets/components/compass-system.gif)
 
 I developed a compass system inspired by Fortnite's HUD design, positioned at the top center of the screen.
 
 The compass displays directional information during gameplay, providing a familiar navigation reference while moving through the game world.
 
-## Gameplay HUD Layout
+## 2. Gameplay HUD Layout
 
 The gameplay interface includes several HUD elements positioned around the screen:
 

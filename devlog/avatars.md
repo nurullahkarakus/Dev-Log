@@ -2,26 +2,11 @@
 
 # Avatar Management & Animation System
 
-<table>
-  <tr>
-    <td width="50%">
-      <img src="../assets/avatars/avatars-1.gif" alt="Avatar selection screen" width="100%">
-    </td>
-    <td width="50%">
-      <img src="../assets/avatars/avatars-2.gif" alt="Adding a new Ready Player Me avatar" width="100%">
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <img src="../assets/avatars/avatars-3.gif" alt="Removing an avatar" width="100%">
-    </td>
-    <td width="50%">
-      <img src="../assets/avatars/avatars-4.gif" alt="Character animation selection wheel" width="100%">
-    </td>
-  </tr>
-</table>
+Players manage their Ready Player Me avatars and animations through my custom C#/.NET backend, with local GLB caching.
 
-## Avatar selection & management
+## 1. Avatar Selection & Management
+
+![Avatar selection screen](../assets/avatars/avatars-1.gif)
 
 The avatar selection screen retrieves all Ready Player Me avatars associated with the authenticated user.
 
@@ -31,7 +16,9 @@ The selection interface displays up to three avatars simultaneously. Users can n
 
 Selecting an avatar triggers a transition animation before confirming the selection.
 
-## Adding new avatars
+## 2. Adding New Avatars
+
+![Adding a new avatar](../assets/avatars/avatars-2.gif)
 
 Users can add new avatars using a Ready Player Me URL or shortcode.
 
@@ -39,7 +26,9 @@ The submitted identifier is first validated through the backend. If the avatar i
 
 The entire process happens within seconds, allowing the newly added avatar to become available in the selection interface almost immediately.
 
-## Avatar removal
+## 3. Avatar Removal
+
+![Removing an avatar](../assets/avatars/avatars-3.gif)
 
 Users can remove the currently displayed avatar directly from the interface.
 
@@ -49,7 +38,9 @@ If the API or database connection is unavailable, the removal is not completed. 
 
 Previously removed avatars can be added again using their Ready Player Me URL or shortcode.
 
-## Character animation system
+## 4. Character Animation System
+
+![Animation selection wheel](../assets/avatars/avatars-4.gif)
 
 The animation interface provides a character-specific animation selection system with a hierarchical category structure.
 
@@ -65,7 +56,7 @@ The selection interface appears as a radial wheel in the center of the screen, s
 
 During animation playback, the other displayed avatars are intentionally hidden, keeping the focus on the selected character.
 
-## Backend integration & local caching
+## 5. Backend Integration & Local Caching
 
 Avatar management is integrated with the custom-built C#/.NET backend and MySQL database.
 

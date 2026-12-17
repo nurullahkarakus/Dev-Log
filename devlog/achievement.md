@@ -2,21 +2,11 @@
 
 # Achievement System & Live Progression
 
-<table>
-  <tr>
-    <td width="33%">
-      <img src="../assets/achievement/achievement-1.gif" alt="Live achievement configuration update" width="100%">
-    </td>
-    <td width="33%">
-      <img src="../assets/achievement/achievement-2.gif" alt="Achievement progression during gameplay" width="100%">
-    </td>
-    <td width="33%">
-      <img src="../assets/achievement/achievement-3.gif" alt="Completed achievements in the achievement menu" width="100%">
-    </td>
-  </tr>
-</table>
+Achievements are defined in my custom C#/.NET backend and MySQL database, so they can change while the game is running.
 
-## Live achievement updates
+## 1. Live Achievement Updates
+
+![Live achievement update through Swagger](../assets/achievement/achievement-1.gif)
 
 Achievement definitions and progression requirements are managed through a custom-built C#/.NET ASP.NET Core Web API rather than being hardcoded into the game.
 
@@ -26,7 +16,7 @@ For example, an achievement requiring 25 punches can be updated to require 50 th
 
 New achievements can also be added through the API and become available in-game while the game is running.
 
-## Hierarchical achievement structure
+## 2. Hierarchical Achievement Structure
 
 The system supports multiple achievement categories, each containing its own subcategories and individual achievements.
 
@@ -38,7 +28,9 @@ Achievements can have multiple progression tiers, each with its own requirements
 
 Achievement requirements, tier definitions, images, descriptions and display text are retrieved from the database through the API.
 
-## Gameplay integration
+## 3. Gameplay Integration
+
+![Achievement progress during gameplay](../assets/achievement/achievement-2.gif)
 
 Achievements track player actions during gameplay. Actions such as punching and kicking contribute to the corresponding achievement progress.
 
@@ -46,11 +38,13 @@ Whenever an achievement receives progress, a notification appears on the left si
 
 The loading screen also includes character interactions, allowing achievement progress to be demonstrated through actions such as punching and kicking.
 
-## Completion tracking
+## 4. Completion Tracking
+
+![Completed achievements in the menu](../assets/achievement/achievement-3.gif)
 
 Completed achievements are marked accordingly in the achievement menu. Players can review their progress and distinguish completed achievements from those still in progress.
 
-## Backend & data management
+## 5. Backend & Data Management
 
 The entire achievement system is powered by a custom-built C#/.NET backend and a MySQL database.
 
